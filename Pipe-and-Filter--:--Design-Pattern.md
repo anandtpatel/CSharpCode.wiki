@@ -14,7 +14,7 @@ The most common implementations of a pipe and filter architecture are
 - ASP.Net Http Pipeline (Begin_Request, Authorize_Request, etc)
 - Command Line piping (ps -ax | grep Finder)
 
-Real World Use Case
+**Real World Use Case**
 
 - Batch processing, 
 - ETL
