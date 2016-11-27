@@ -23,3 +23,7 @@ For example, let's assume a new order arrives in our enterprise in the form of a
 
 <br/>
 ![pipe filter](http://www.enterpriseintegrationpatterns.com/img/PipesAndFilters.gif)
+
+**CODE**
+
+- https://github.com/anandtpatel/CSharpCode/tree/master/src/CSharpCode/DesignPatterns/PipeFilter
