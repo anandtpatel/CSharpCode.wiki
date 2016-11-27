@@ -3,6 +3,8 @@
 - Each step is a called a filter component and the entire sequence of called the pipeline. 
 - The filter components take a message as input, do some sort of transformation on it and then send it to the next filter component for further processing. 
 
+_Pipeline is similar to chain of responsibility_. The main difference is that in the chain, each "link" passes something to the next until one knows what to do with it, then the process stops. In pipeline, something is passed to every chain in the link and potentially modified with each pass. This is where "pipes and filters" come into play because one link may filter while other links in the pipe may add.
+
 **Examples**
 
 The most common implementations of a pipe and filter architecture are 
