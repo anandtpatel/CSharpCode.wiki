@@ -1,3 +1,3 @@
 Welcome to the CSharpCode wiki!
 
-Links - coming soon
+[C#](https://github.com/anandtpatel/CSharpCode/wiki/C%23)
