@@ -19,4 +19,5 @@ For example, let's assume a new order arrives in our enterprise in the form of a
 - A second requirement is that the messages contain authentication information in the form of a digital certificate to ensure that orders are placed only by trusted customers. 
 - In addition, duplicate messages could be sent from external parties (remember all the warnings on the popular shopping sites to click the 'Order Now' button only once?). To avoid duplicate shipments and unhappy customers, we need to eliminate duplicate messages before subsequent order processing steps are initiated. To meet these requirements, we need to transform a stream of possibly duplicated, encrypted messages containing extra authentication data into a stream of unique, simple plain-text order messages without the extraneous data fields.
 
+
 ![pipe filter](http://www.enterpriseintegrationpatterns.com/img/PipesAndFilters.gif)
