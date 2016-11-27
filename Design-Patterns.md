@@ -1,1 +1,1 @@
-1
+- [Pipe & Filter](https://github.com/anandtpatel/CSharpCode/wiki/Design-Patterns)
