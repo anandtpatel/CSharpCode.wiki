@@ -43,3 +43,7 @@ This is what happens when we execute this code:
 2. This returns an IEnumerable<int>. Remember that it’s not returning a list, but a promise to return a sequence of numbers when asked for it (more concretely, it exposes an iterator to allow us to act on that promise).
 3. Each iteration of the foreach loop calls the iterator method. When the yield return statement is reached the value is returned, and the current location in code is retained. Execution is restarted from that location the next time that the iterator function is called.
 4. The end result is that you get the numbers 1 to 5 printed in the console.
+
+**References**
+
+- https://www.kenneth-truyers.net/2016/05/12/yield-return-in-c/
