@@ -1,1 +1,1 @@
-# ****Yield return versus traditional loops****
+# Yield return versus traditional loops
