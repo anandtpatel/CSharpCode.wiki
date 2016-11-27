@@ -1,4 +1,4 @@
-- **Pipe and Filter Design Pattern**
--- Batch processing, 
--- ETL
--- Workflow, etc.
+ **Pipe and Filter Design Pattern**
+ - Batch processing, 
+ - ETL
+ - Workflow, etc.
