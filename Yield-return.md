@@ -22,4 +22,16 @@ These are the steps that are executed:
 3. The foreach-construct loops over all the values in the list.
 4. The net result is that we get numbers 1 to 5 printed in the console.
 
+
 Now, let’s look at an example with the yield return statement:
+
+    IEnumerable<int> GenerateWithYield()
+    {
+        var i = 0;
+        while (i<5)
+            yield return ++i;
+    }
+ 
+    foreach(var number in GenerateWithYield())
+        Console.WriteLine(number);
+
