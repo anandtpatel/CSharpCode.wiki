@@ -35,7 +35,7 @@ Now, let’s look at an example with the yield return statement:
     foreach(var number in GenerateWithYield())
         Console.WriteLine(number);
 
-At first sight, we might think that this is a function which returns a list of 5 numbers. However, because of the yield-statement, this is actually something completely different. This method doesn’t in fact return a list at all. What it does is it creates a state-machine with a promise to return 5 numbers. That’s a whole different thing than a list of 5 numbers. While often the result is the same, there are certain subtleties you need to be aware of.
+At first sight, we might think that this is a function which returns a list of 5 numbers. However, because of the yield-statement, this is actually something completely different. This method doesn’t in fact return a list at all. **What it does is it creates a state-machine with a promise to return 5 numbers**. That’s a whole different thing than a list of 5 numbers. While often the result is the same, there are certain subtleties you need to be aware of.
 
 This is what happens when we execute this code:
 
