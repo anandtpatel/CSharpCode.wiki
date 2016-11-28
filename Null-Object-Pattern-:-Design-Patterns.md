@@ -14,7 +14,9 @@ The null object pattern is usually used with other design patterns.
 - Another design pattern that is often found with the null object pattern is the **_strategy pattern_**. When one of the strategies requires no functionality, a null object can be used. 
 - A third common associated pattern is the **_factory method pattern_**, where the factory may return a null object instance.
 
-Example
+### Example
+
+**BEFORE**
 
     public interface IShape
     {
