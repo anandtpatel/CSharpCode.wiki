@@ -13,3 +13,50 @@ The null object pattern is usually used with other design patterns.
 - The null object class itself is often created as a **_Singleton_**. This limits the number of instances to one, which is ideal as null objects generally have no state and no functionality so creating additional objects would add unnecessary overhead to your software. 
 - Another design pattern that is often found with the null object pattern is the **_strategy pattern_**. When one of the strategies requires no functionality, a null object can be used. 
 - A third common associated pattern is the **_factory method pattern_**, where the factory may return a null object instance.
+
+Example
+
+    public interface IShape
+    {
+         void Draw();
+    }
+    public class Square : IShape
+    {
+         public void Draw()
+         {
+              Console.WriteLine("Drawing a Square...");
+         }
+    }
+    public class ShapeService
+    {
+         public IShape GetShapeById(int id)
+         {
+                var square = GetShapeFromDatabase(id); // Details of method removed for simplicity
+                return square;            
+         }
+    }
+    public class Program
+    {
+         public static void Main()
+         {
+              var shapeService = new ShapeService();
+              var shape = shapeService.GetShapeById(3);
+
+              shape.Draw(); // Can cause a null reference exception
+          }
+    }
+
+    //With Exception Handling
+    public class Program
+    {
+         public static void Main()
+         {
+              var shapeService = new ShapeService();
+              var shape = shapeService.GetShapeById(3);
+
+              if (shape != null)
+              {
+                  shape.Draw();
+              }
+         }
+    }
