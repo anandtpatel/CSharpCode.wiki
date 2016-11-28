@@ -101,18 +101,6 @@ The null object pattern is usually used with other design patterns.
               var shapeService = new ShapeService();
               var shape = shapeService.GetShapeById(3);
 
-              shape.Draw(); // Can cause a null reference exception
-          }
-    }
-
-    //With Exception Handling
-    public class Program
-    {
-         public static void Main()
-         {
-              var shapeService = new ShapeService();
-              var shape = shapeService.GetShapeById(3);
-
               shape.Draw(); // No need to check for null
-         }
+          }
     }
