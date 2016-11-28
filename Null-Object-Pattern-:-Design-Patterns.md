@@ -33,7 +33,8 @@ The null object pattern is usually used with other design patterns.
     {
          public IShape GetShapeById(int id)
          {
-                var square = GetShapeFromDatabase(id); // Details of method removed for simplicity
+                // Details of method removed for simplicity
+                var square = GetShapeFromDatabase(id); 
                 return square;            
          }
     }
