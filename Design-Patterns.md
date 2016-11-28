@@ -1,1 +1,2 @@
 - [Pipe & Filter](https://github.com/anandtpatel/CSharpCode/wiki/Pipe-and-Filter--:--Design-Pattern)
+- [Null Objects](https://github.com/anandtpatel/CSharpCode/wiki/Null-Object-Pattern-:-Design-Patterns)
