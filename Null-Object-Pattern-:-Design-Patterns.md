@@ -104,3 +104,12 @@ The null object pattern is usually used with other design patterns.
               shape.Draw(); // No need to check for null
           }
     }
+
+### Code
+
+https://github.com/anandtpatel/CSharpCode/blob/master/src/CSharpCode/DesignPatterns/NullObject.cs
+
+### References
+
+- http://www.blackwasp.co.uk/NullObject.aspx
+- http://barguti.net/design-patterns-null-object-pattern/
