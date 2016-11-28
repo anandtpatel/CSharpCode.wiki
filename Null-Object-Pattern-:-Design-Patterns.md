@@ -6,7 +6,7 @@ The Null Object pattern is also know as the ‘Stub’, the ‘Active Null’ pa
 
 Instead of passing null references and checking for the presence of null before any operation, you create a specific class that represents a non-functional dependency. This class implements an expected interface or inherits from an abstract class but includes no functionality. Its methods and properties perform no action and return default, fixed values. This allows any dependant object to use null object dependencies without performing any pre-checks, simplifying the code.
 
-Real World Use Case
+### Real World Use Case
 
 The null object pattern is usually used with other design patterns. 
 
