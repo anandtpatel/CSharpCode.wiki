@@ -63,3 +63,56 @@ The null object pattern is usually used with other design patterns.
               }
          }
     }
+
+
+
+**AFTER**
+
+    public interface IShape
+    {
+         void Draw();
+    }
+    public class Square : IShape
+    {
+         public void Draw()
+         {
+              Console.WriteLine("Drawing a Square...");
+         }
+    }
+    public class NullShape : IShape
+    {
+         public void Draw()
+         {
+             // Do Nothing
+         }
+    }
+    public class ShapeService
+    {
+         public IShape GetShapeById(int id)
+         {
+              var square = GetShapeFromDatabase(id);
+              return square ?? new NullShape();
+         }
+    }
+    public class Program
+    {
+         public static void Main()
+         {
+              var shapeService = new ShapeService();
+              var shape = shapeService.GetShapeById(3);
+
+              shape.Draw(); // Can cause a null reference exception
+          }
+    }
+
+    //With Exception Handling
+    public class Program
+    {
+         public static void Main()
+         {
+              var shapeService = new ShapeService();
+              var shape = shapeService.GetShapeById(3);
+
+              shape.Draw(); // No need to check for null
+         }
+    }
