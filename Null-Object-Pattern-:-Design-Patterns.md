@@ -1,3 +1,7 @@
 The **_null object pattern_** is a very simple and useful pattern. When implemented properly, it can greatly reduce the amount of code by eliminating all the checks and guards against null object references. The pattern is used to shield clients from having to handle a null case when a service or an objects returns a null. This is accomplished by returning an object that is a ‘null implementation’ for the case when no result is found. This is common when the design follows a **_strategy-like pattern_**, where an object takes in an instance of another dependent object and invokes an operation on it. In some cases, the passed in object returns no results or fails to return a result. Rather than returning back a null reference, an instance of a null-object implementation is returned. 
 
 The Null Object pattern is also know as the ‘Stub’, the ‘Active Null’ pattern, or the ‘Do Nothing’ pattern.
+
+### HOW
+
+Instead of passing null references and checking for the presence of null before any operation, you create a specific class that represents a non-functional dependency. This class implements an expected interface or inherits from an abstract class but includes no functionality. Its methods and properties perform no action and return default, fixed values. This allows any dependant object to use null object dependencies without performing any pre-checks, simplifying the code.
